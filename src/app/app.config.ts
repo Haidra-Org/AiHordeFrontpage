@@ -19,6 +19,7 @@ import {
 } from '@angular/common/http';
 import { firstValueFrom } from 'rxjs';
 import { TranslocoHttpLoader } from './transloco-loader';
+import { AVAILABLE_LANGS } from './services/language.service';
 import { provideTransloco, TranslocoService } from '@jsverse/transloco';
 import { clientAgentInterceptor } from './services/interceptors/client-agent.interceptor';
 import { rateLimitInterceptor } from './services/interceptors/rate-limit.interceptor';
@@ -56,12 +57,16 @@ export const appConfig: ApplicationConfig = {
     ),
     provideTransloco({
       config: {
-        availableLangs: ['en'],
+        availableLangs: [...AVAILABLE_LANGS],
         defaultLang: 'en',
         // Remove this option if your application doesn't support changing language in runtime.
         reRenderOnLangChange: true,
         prodMode: !isDevMode(),
         fallbackLang: 'en',
+        // A language file may carry only the keys translated so far. Reading a
+        // key the active language has not translated yet then falls back to the
+        // English line instead of showing the raw key.
+        missingHandler: { useFallbackTranslation: true },
       },
       loader: TranslocoHttpLoader,
     }),

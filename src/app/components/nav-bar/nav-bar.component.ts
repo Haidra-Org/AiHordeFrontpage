@@ -32,6 +32,7 @@ import { StickyHeaderDirective } from '../../helper/sticky-header.directive';
 import { IconComponent } from '../icon/icon.component';
 import { NavDropdownComponent } from '../nav-dropdown/nav-dropdown.component';
 import { ThemeToggleComponent } from '../theme-toggle/theme-toggle.component';
+import { LangToggleComponent } from '../lang-toggle/lang-toggle.component';
 import { ModerationCountComponent } from '../admin/moderation-count/moderation-count.component';
 import { NavItem } from './nav-item';
 import { ListCount } from '../../types/moderation';
@@ -71,6 +72,7 @@ function readStoredStars(): number | null {
     IconComponent,
     NavDropdownComponent,
     ThemeToggleComponent,
+    LangToggleComponent,
     ModerationCountComponent,
   ],
   templateUrl: './nav-bar.component.html',

@@ -1,0 +1,60 @@
+<div class="relative" #wrapper>
+  <!-- Toggle Button -->
+  <button
+    type="button"
+    class="inline-flex items-center p-2 text-sm text-gray-500 rounded-lg hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600"
+    [attr.aria-expanded]="isOpen()"
+    aria-haspopup="true"
+    [attr.aria-label]="'nav.language.aria_label' | transloco"
+    (click)="toggleDropdown()"
+  >
+    <app-icon name="globe-alt" class="w-5 h-5" aria-hidden="true" />
+  </button>
+
+  <!-- Dropdown Menu -->
+  @if (isOpen()) {
+    <div
+      class="absolute right-0 z-50 mt-2 w-48 bg-white rounded-lg shadow-lg dark:bg-gray-700 border border-gray-200 dark:border-gray-600"
+    >
+      <ul
+        class="py-1 text-sm text-gray-700 dark:text-gray-200"
+        role="menu"
+        aria-orientation="vertical"
+      >
+        @for (lang of languageService.availableLangs; track lang) {
+          <li>
+            <button
+              type="button"
+              class="w-full text-left px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 flex items-center justify-between"
+              [class.bg-gray-100]="
+                languageService.activeLang() === lang && !themeService.isDark()
+              "
+              [class.bg-gray-600]="
+                languageService.activeLang() === lang && themeService.isDark()
+              "
+              role="menuitem"
+              (click)="selectLang(lang)"
+            >
+              <span class="flex items-center gap-2">
+                {{ langNameKey(lang) | transloco }}
+              </span>
+              @if (languageService.activeLang() === lang) {
+                <app-icon
+                  name="check-filled"
+                  class="w-4 h-4 text-purple-600 dark:text-purple-400"
+                  viewBox="0 0 20 20"
+                  aria-hidden="true"
+                />
+              }
+              @if (languageService.activeLang() === lang) {
+                <span class="sr-only">{{
+                  "nav.language.sr_current" | transloco
+                }}</span>
+              }
+            </button>
+          </li>
+        }
+      </ul>
+    </div>
+  }
+</div>
