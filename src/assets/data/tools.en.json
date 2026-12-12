@@ -33,6 +33,20 @@
     "recommended": true
   },
   {
+    "name": "BasaltWorker",
+    "description": "A local bridge that takes AI Horde text jobs and runs them on a Basalt inference server. It includes a terminal UI for operating the worker, and it does not generate images.",
+    "link": "https://github.com/TriDefender/Basalt4Horde",
+    "categories": ["Worker", "Text Generation"],
+    "itemType": "tool",
+    "domain": ["text"],
+    "platform": ["windows", "linux"],
+    "functionKind": "worker",
+    "sourceControlLink": "https://github.com/TriDefender/Basalt4Horde",
+    "discordSection": "horde-tools",
+    "discordAuthor": "523226281438085151",
+    "discordDescription": "a local text-worker bridge that runs Horde text jobs on a Basalt inference server"
+  },
+  {
     "name": "Godot Engine plugin",
     "description": "Easily integrate AI Horde image generation into your games.",
     "link": "https://github.com/Haidra-Org/AI-Horde-Godot-Addon",
