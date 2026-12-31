@@ -1,0 +1,1 @@
+import{Y as Jl,b as Cb,ft as Mw,un as Xl}from"./chunk-Bp1eBIJf.js";var m=(()=>{class e{static{this.ɵfac=function(t){return new(t||e)}}static{this.ɵcmp=Mw({type:e,selectors:[[`app-register`]],decls:2,vars:0,template:function(t,p){t&1&&(Jl(0,`p`),Cb(1,`register works!`),Xl())},encapsulation:2})}}return e})();export{m as RegisterComponent};

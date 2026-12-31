@@ -1,7 +1,7 @@
 [
   {
     "name": "AI Horde Image Generation",
-    "description": "Generate images here on this site. Pick a model, write a prompt, and watch the picture arrive; your results are kept in the browser so you can come back to them.",
+    "description": "Choose a model and describe the picture you want. The studio saves your images in this browser.",
     "image": "assets/img/guis/ai-horde-image-generation.png",
     "link": "/generate/image",
     "downloadButtonText": "Open",
@@ -11,12 +11,11 @@
     "functionKind": "frontend",
     "platform": ["web"],
     "onThisSite": true,
-    "recommended": true,
     "easyToUse": true
   },
   {
     "name": "AI Horde Alchemy",
-    "description": "Change pictures you already have, here on this site: make them larger, sharpen faces, cut out backgrounds, or read what is in them.",
+    "description": "Enlarge pictures, restore faces, remove backgrounds or generate captions for images you already have.",
     "image": "assets/img/guis/ai-horde-alchemy.png",
     "link": "/generate/alchemy",
     "downloadButtonText": "Open",
@@ -26,7 +25,6 @@
     "functionKind": "frontend",
     "platform": ["web"],
     "onThisSite": true,
-    "recommended": true,
     "easyToUse": true
   },
   {

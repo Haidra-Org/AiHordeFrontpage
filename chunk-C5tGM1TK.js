@@ -1,0 +1,1 @@
+function u(t,e,s){let r=Array.from(e.querySelectorAll(s)),o=r.at(0),c=r.at(-1);if(!o||!c)return;let f=e.ownerDocument.activeElement;t.shiftKey&&(f===o||f===e)?(t.preventDefault(),c.focus()):!t.shiftKey&&f===c&&(t.preventDefault(),o.focus())}export{u as t};

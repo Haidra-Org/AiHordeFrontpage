@@ -1,0 +1,1 @@
+var e=/^\d{4}-\d\d-\d\dT\d\d:\d\d(?::\d\d(?:\.\d+)?)?$/;function n(d){if(!d)return null;let t=new Date(e.test(d)?`${d}Z`:d);return Number.isNaN(t.getTime())?null:t}export{n as t};

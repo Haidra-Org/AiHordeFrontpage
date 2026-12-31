@@ -576,6 +576,7 @@
   },
   {
     "name": "Writers Guild",
+    "tasks": ["write"],
     "description": "A SillyTavern alternative focused on short story writing with full support for Tavern cards and Lorebooks.",
     "link": "https://github.com/amiantos/writers-guild",
     "categories": ["Web", "Text Generation"],
