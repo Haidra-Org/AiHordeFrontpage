@@ -1,1 +1,0 @@
-var o=[{path:``,redirectTo:`workers`,pathMatch:`full`},{path:`workers`,loadComponent:()=>import(`./chunk-CGXonkbo.js`).then(e=>e.WorkersComponent)},{path:`joining`,redirectTo:`workers`,pathMatch:`full`},{path:`donate`,loadComponent:()=>import(`./chunk-rcG3g_xy.js`).then(e=>e.DonateComponent)}];export{o as contributeRoutes};

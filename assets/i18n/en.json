@@ -783,7 +783,6 @@
   "docs.guide.source.title": "Source image controls",
   "docs.guide.source.topic": "Control map previews",
   "docs.guide.source.figure1.title": "Edit mask/image and Denoising strength",
-  "docs.guide.source.figure1.title": "Edit mask/image and Denoising strength",
   "docs.guide.source.figure1.alt": "Source image card in Edit the image (img2img) mode with a lakeside cabin and Denoising strength set to 0.75.",
   "docs.guide.source.figure1.mark1": "Choose a mode for the source image.",
   "docs.guide.source.figure1.mark2": "Select Edit mask/image to mark the area to change.",
