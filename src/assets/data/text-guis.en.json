@@ -123,5 +123,17 @@
     "functionKind": "frontend",
     "platform": ["web", "windows", "linux", "macos"],
     "sourceControlLink": "https://github.com/alexeyvolkoff/direct"
+  },
+  {
+    "name": "Vega Chat",
+    "description": "Zero-signup web chat and image studio over AI Horde with live model ranking, automatic worker failover, an OpenAI-compatible /api/v1 gateway, and a local stdlib proxy and CLI.",
+    "image": "assets/img/guis/vega-chat.png",
+    "link": "https://pacodelavega.online",
+    "categories": ["Web"],
+    "itemType": "gui-text",
+    "domain": ["text", "image"],
+    "functionKind": "frontend",
+    "platform": ["web"],
+    "sourceControlLink": "https://github.com/pacodelavega/distributed-local-llm"
   }
 ]
